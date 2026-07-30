@@ -1,0 +1,26 @@
+# Java compiled output
+*. class
+*. jar
+# IntelliJ IDEA
+. idea /
+*. iml
+# Maven / Gradle build output
+bin/
+target /
+build /
+. gradle /
+# macOS metadata
+. DS_Store
+
+.vscode
+bin
+src/*.class
+
+# Ignore Gradle project-specific cache directory
+.gradle
+
+# Ignore Gradle build output directory
+build
+
+# Ignore Kotlin plugin data
+.kotlin

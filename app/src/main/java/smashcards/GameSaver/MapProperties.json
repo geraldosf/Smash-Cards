@@ -1,0 +1,174 @@
+{
+  "vertexStages": {
+    "0": {
+      "name": "root",
+      "id": 0,
+      "x": 74,
+      "y": 29
+    },
+    "1": {
+      "id": 1,
+      "type": "Healing",
+      "x": 74,
+      "y": 17
+    },
+    "2": {
+      "id": 2,
+      "type": "Combat",
+      "x": 54,
+      "y": 25
+    },
+    "3": {
+      "id": 3,
+      "type": "Temple",
+      "x": 54,
+      "y": 21
+    },
+    "4": {
+      "id": 4,
+      "type": "Memory",
+      "x": 74,
+      "y": 25
+    },
+    "5": {
+      "id": 5,
+      "type": "Healing",
+      "x": 74,
+      "y": 21
+    },
+    "6": {
+      "id": 6,
+      "type": "Healing",
+      "x": 94,
+      "y": 25
+    },
+    "7": {
+      "id": 7,
+      "type": "Healing",
+      "x": 94,
+      "y": 21
+    },
+    "8": {
+      "id": 8,
+      "type": "Market",
+      "x": 54,
+      "y": 13
+    },
+    "9": {
+      "id": 9,
+      "type": "Temple",
+      "x": 54,
+      "y": 9
+    },
+    "10": {
+      "id": 10,
+      "type": "Market",
+      "x": 74,
+      "y": 13
+    },
+    "11": {
+      "id": 11,
+      "type": "Healing",
+      "x": 74,
+      "y": 9
+    },
+    "12": {
+      "id": 12,
+      "type": "Memory",
+      "x": 94,
+      "y": 13
+    },
+    "13": {
+      "id": 13,
+      "type": "Market",
+      "x": 94,
+      "y": 9
+    },
+    "14": {
+      "name": "finalBoss",
+      "id": 14,
+      "x": 74,
+      "y": 5
+    }
+  },
+  "edges": [
+    {
+      "source": 0,
+      "target": 2
+    },
+    {
+      "source": 2,
+      "target": 3
+    },
+    {
+      "source": 3,
+      "target": 1
+    },
+    {
+      "source": 0,
+      "target": 4
+    },
+    {
+      "source": 4,
+      "target": 5
+    },
+    {
+      "source": 5,
+      "target": 1
+    },
+    {
+      "source": 0,
+      "target": 6
+    },
+    {
+      "source": 6,
+      "target": 7
+    },
+    {
+      "source": 7,
+      "target": 1
+    },
+    {
+      "source": 1,
+      "target": 8
+    },
+    {
+      "source": 8,
+      "target": 9
+    },
+    {
+      "source": 9,
+      "target": 14
+    },
+    {
+      "source": 1,
+      "target": 10
+    },
+    {
+      "source": 10,
+      "target": 11
+    },
+    {
+      "source": 11,
+      "target": 14
+    },
+    {
+      "source": 1,
+      "target": 12
+    },
+    {
+      "source": 12,
+      "target": 13
+    },
+    {
+      "source": 13,
+      "target": 14
+    }
+  ],
+  "currentStage": {
+    "name": "root",
+    "id": 0,
+    "x": 74,
+    "y": 29
+  }
+}
